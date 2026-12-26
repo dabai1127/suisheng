@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">随声提词</string>
+    <style name="Light" parent="android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:colorAccent">#007AFF</item>
+        <item name="android:statusBarColor">#F5F5F7</item>
+        <item name="android:navigationBarColor">#F5F5F7</item>
+        <item name="android:windowLightStatusBar">true</item>
+        <item name="android:windowLightNavigationBar">true</item>
+        <item name="android:windowBackground">#F5F5F7</item>
+    </style>
+    <string name="service_description">在直播或拍摄时显示可拖动的提词窗，配合麦克风和本机离线语音识别跟随朗读。仅在你开启跟读后工作，关闭提词窗即结束。本服务不读取其他应用的界面内容。</string>
+    <style name="Theme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#638BFF</item>
+        <item name="android:statusBarColor">#16171B</item>
+        <item name="android:navigationBarColor">#16171B</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:windowLightNavigationBar">false</item>
+        <item name="android:windowBackground">#16171B</item>
+    </style>
+</resources>

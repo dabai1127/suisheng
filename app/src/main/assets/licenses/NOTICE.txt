@@ -1,0 +1,29 @@
+This app includes the following third-party components:
+
+Sherpa-ONNX 1.13.8 (Apache License 2.0)
+https://github.com/k2-fsa/sherpa-onnx/tree/v1.13.8
+
+X-ASR-zh-en streaming Zipformer Transducer, 480 ms INT8 (Apache License 2.0)
+https://github.com/Gilgamesh-J/X-ASR
+Distributed by k2-fsa as sherpa-onnx-x-asr-480ms-streaming-zipformer-transducer-zh-en-int8-2026-06-05.
+Modified tokens.txt by removing word boundary prefixes from Chinese character tokens for hotword matching.
+
+Sherpa-ONNX streaming Zipformer small CTC Chinese int8 model (Apache License 2.0)
+https://huggingface.co/csukuangfj/sherpa-onnx-streaming-zipformer-small-ctc-zh-int8-2025-04-01
+
+Icefall streaming Zipformer WenetSpeech 20230615 (Apache License 2.0)
+epoch 12, avg 4, chunk 16, left 128. INT8 encoder and joiner, FP32 decoder.
+https://huggingface.co/pkufool/icefall-asr-zipformer-streaming-wenetspeech-20230615
+
+Optional model from the sherpa-onnx ASR releases, installed separately:
+Icefall multi-zh-hans Zipformer Large
+https://huggingface.co/yuekai/icefall-asr-multi-zh-hans-zipformer-large
+
+ONNX Runtime 1.28.2, distributed with the Sherpa-ONNX Android library (MIT License)
+https://github.com/microsoft/onnxruntime
+
+Apache Commons Compress 1.21 (Apache License 2.0), BZip2 input classes and dependencies
+https://commons.apache.org/proper/commons-compress/
+
+pypinyin 0.56.0 (MIT License), used to generate syllables.bin, a lookup table of character readings
+https://github.com/mozillazg/python-pinyin
