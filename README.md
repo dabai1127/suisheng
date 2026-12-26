@@ -2,6 +2,13 @@
 
 随声提词是一款适用于 Android 10 及以上版本的悬浮提词器。把提词窗拖到前置摄像头附近，按自己的节奏朗读。应用在手机上识别语音并与台本逐字匹配。已确认的文字变灰，未读文字默认保持白色。读到窗口下方时，稿件平滑上移。
 
+<table>
+  <tr>
+    <td><img src="https://github.com/dabai1127/suisheng/blob/main/Screenshot_20261226_143729.png?raw=true" alt="图1" width="50%"></td>
+    <td><img src="https://github.com/dabai1127/suisheng/blob/main/Screenshot_20261226_143820.png?raw=true" alt="图2" width="50%"></td>
+  </tr>
+</table>
+
 ## 第一次使用
 
 1. 在手机上安装 `随声提词.apk`（约 260 MB）。默认模型 X-ASR 已随应用安装。
@@ -109,5 +116,4 @@ python build.py
 | [Models.java](app/src/main/java/cn/suisheng/prompt/Models.java) 和 [ModelPack.java](app/src/main/java/cn/suisheng/prompt/ModelPack.java) | 模型选择、下载、校验和安装 |
 | [prompt.c](app/src/main/cpp/prompt.c) | 通过 JNI 调用 sherpa-onnx C API |
 | [NOTICE.txt](app/src/main/assets/licenses/NOTICE.txt) | 第三方组件、模型来源与许可说明 |
-
 
